@@ -1,6 +1,6 @@
-# learning-c-
+# learning-cpp
 
-Documenting my C++ fundamentals as a first-year B.Tech CSE (AI & ML) student at SRMIST.
+Documenting my C++ fundamentals as a first-year B.Tech CSE (AI & ML) student at SRMIST — building on my [C programming journey](https://github.com/anindyadan2006-code/c-programming-journey).
 
 ## Programs Included
 - `banking.cpp` — Menu-driven console banking system with PIN check, deposit, withdrawal, and balance inquiry
